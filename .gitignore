@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+local-state/
+*.log
+*.ini
+*.vdf
+*.xwd
+*.png
+*.dmp
+original-*.dll

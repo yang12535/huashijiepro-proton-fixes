@@ -1,0 +1,48 @@
+{
+  "validated_on": "2026-10-21",
+  "environment": {
+    "os": "Ubuntu 24.04.5 GNOME / Wayland / XWayland",
+    "tablet": "Wacom One by Wacom S CTL-472 (056a:037a)",
+    "application": "HuashijiePro 3.4.6 / build 463 / Qt 6.12.0 / Windows x64",
+    "proton": "experimental-11.0-20261014-x86_64"
+  },
+  "xwintab": {
+    "repository": "https://github.com/Graham--M/XWinTab",
+    "tag": "v0.5.0",
+    "commit": "ce23c85b14d1adece10880112ce91fbf46a10ae3",
+    "release_url": "https://github.com/Graham--M/XWinTab/releases/download/v0.5.0/XWinTab.v0.5.0.zip",
+    "archive_sha256": "67380861f78a3edef9e29517df42cc3817a35a3c021c3313df7bfcbdc915a823"
+  },
+  "mscms": {
+    "upstream_fix": "https://github.com/wine-mirror/wine/commit/6bf850b5815f3339ee306e8550aa2427f80e5849",
+    "original_sha256": "3793ea7418e8cf26160a4c1d5e140fb4c94cd8de5e3567d22355f17ae31656c8",
+    "patched_sha256": "68c9e587468c3e82f072ece3869fe6a50f1f215a3c8c0be1c9181eb8c3c50083",
+    "function": "WcsCreateIccProfile",
+    "tested_rva": "0x12e8",
+    "tested_file_offset": 4840,
+    "replacement_hex": "31c0c3",
+    "native_marker": "Local repair DLL"
+  },
+  "validation": {
+    "native_pressure": {
+      "samples": 1320,
+      "min": 0,
+      "max": 65502,
+      "distinct": 506
+    },
+    "wine_builtin_wintab": {
+      "normal_window": "pressure packets received",
+      "message_only_window": "no packets"
+    },
+    "xwintab": {
+      "normal_window": "variable pressure received",
+      "message_only_window": "variable pressure received",
+      "hsjpro_canvas": "user confirmed real pressure changes stroke thickness or opacity at similar drawing speed"
+    }
+  },
+  "limitations": [
+    "Tilt, eraser, multiple tablets and prolonged stability not tested.",
+    "One initial Steam launch aborted with tcache_thread_shutdown; cause unresolved. Later detached Proton launch stayed running and passed canvas acceptance.",
+    "A diagnostic window was reported unresponsive; it was absent from the live process/window check when this archive was prepared."
+  ]
+}

@@ -1,0 +1,22 @@
+LIBRARY icuuc.dll
+EXPORTS
+    ucnv_open=icu.ucnv_open
+    ucnv_close=icu.ucnv_close
+    UCNV_FROM_U_CALLBACK_SUBSTITUTE=icu.UCNV_FROM_U_CALLBACK_SUBSTITUTE
+    UCNV_TO_U_CALLBACK_SUBSTITUTE=icu.UCNV_TO_U_CALLBACK_SUBSTITUTE
+    ucnv_reset=icu.ucnv_reset
+    ucnv_getMaxCharSize=icu.ucnv_getMaxCharSize
+    ucnv_getName=icu.ucnv_getName
+    ucnv_getToUCallBack=icu.ucnv_getToUCallBack
+    ucnv_getFromUCallBack=icu.ucnv_getFromUCallBack
+    ucnv_setToUCallBack=icu.ucnv_setToUCallBack
+    ucnv_setFromUCallBack=icu.ucnv_setFromUCallBack
+    ucnv_cbToUWriteUChars=icu.ucnv_cbToUWriteUChars
+    ucnv_toUnicode=icu.ucnv_toUnicode
+    ucnv_cbFromUWriteUChars=icu.ucnv_cbFromUWriteUChars
+    ucnv_toUCountPending=icu.ucnv_toUCountPending
+    ucnv_fromUCountPending=icu.ucnv_fromUCountPending
+    ucnv_getStandardName=icu.ucnv_getStandardName
+    ucnv_getAvailableName=icu.ucnv_getAvailableName
+    ucnv_countAvailable=icu.ucnv_countAvailable
+    ucnv_fromUnicode=icu.ucnv_fromUnicode

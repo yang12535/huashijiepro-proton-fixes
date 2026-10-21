@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/wine-mirror/wine",
+  "content_matches_commit": "840a939ee526137639665ff5f587224d6a36403f",
+  "license": "LGPL-2.1-or-later",
+  "files": {
+    "wintab.h": {
+      "url": "https://raw.githubusercontent.com/wine-mirror/wine/840a939ee526137639665ff5f587224d6a36403f/include/wintab.h",
+      "sha256": "5e3b23857dc7087ab51ed8a6429bb48cba7bbfa32f94a8a6a92fe4adfa8b384a"
+    },
+    "pktdef.h": {
+      "url": "https://raw.githubusercontent.com/wine-mirror/wine/840a939ee526137639665ff5f587224d6a36403f/include/pktdef.h",
+      "sha256": "27caca1b08f2f67d02075d339101efb7aa27eafcac452fba44f15d8f615519b1"
+    }
+  }
+}

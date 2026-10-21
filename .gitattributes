@@ -1,0 +1,2 @@
+# Preserve byte-for-byte vendored upstream sources.
+vendor/** -whitespace
