@@ -1,0 +1,288 @@
+{
+  "vdf_lo": "WINEDLLOVERRIDES=mscms=n;wintab32=n,b WINE_SIMULATE_WRITECOPY=1 mesa_glthread=false %command%",
+  "vdf_ov": 0,
+  "steam_like_sh_cmd": "WINEDLLOVERRIDES=mscms=n;wintab32=n,b WINE_SIMULATE_WRITECOPY=1 mesa_glthread=false <HOME>/.local/share/Steam/steamapps/common/SteamLinuxRuntime_4/_v2-entry-point --verb=waitforexitandrun -- '<HOME>/.local/share/Steam/steamapps/common/Proton - Experimental'/proton waitforexitandrun '/dev/shm/hsj_lo_app_test/compat/pfx/drive_c/Program Files/HuashijiePro/hsjpro.exe'",
+  "launcher_pid": 846036,
+  "samples": [
+    {
+      "t": 5.2,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": []
+    },
+    {
+      "t": 10.3,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": [
+        {
+          "wid": 33554441,
+          "pid": 846303,
+          "wm_class": "\"steam_app_4071422257\", \"steam_app_4071422257\""
+        }
+      ]
+    },
+    {
+      "t": 15.5,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": [
+        {
+          "wid": 33554441,
+          "pid": 846303,
+          "wm_class": "\"steam_app_4071422257\", \"steam_app_4071422257\""
+        }
+      ]
+    },
+    {
+      "t": 20.7,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": [
+        {
+          "wid": 33554441,
+          "pid": 846303,
+          "wm_class": "\"steam_app_4071422257\", \"steam_app_4071422257\""
+        }
+      ]
+    },
+    {
+      "t": 25.8,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": [
+        {
+          "wid": 33554441,
+          "pid": 846303,
+          "wm_class": "\"steam_app_4071422257\", \"steam_app_4071422257\""
+        }
+      ]
+    },
+    {
+      "t": 31.0,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": [
+        {
+          "wid": 33554441,
+          "pid": 846303,
+          "wm_class": "\"steam_app_4071422257\", \"steam_app_4071422257\""
+        }
+      ]
+    },
+    {
+      "t": 36.2,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": [
+        {
+          "wid": 33554441,
+          "pid": 846303,
+          "wm_class": "\"steam_app_4071422257\", \"steam_app_4071422257\""
+        }
+      ]
+    },
+    {
+      "t": 41.3,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": [
+        {
+          "wid": 33554441,
+          "pid": 846303,
+          "wm_class": "\"steam_app_4071422257\", \"steam_app_4071422257\""
+        }
+      ]
+    },
+    {
+      "t": 46.5,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": [
+        {
+          "wid": 33554441,
+          "pid": 846303,
+          "wm_class": "\"steam_app_4071422257\", \"steam_app_4071422257\""
+        }
+      ]
+    },
+    {
+      "t": 51.7,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": [
+        {
+          "wid": 33554441,
+          "pid": 846303,
+          "wm_class": "\"steam_app_4071422257\", \"steam_app_4071422257\""
+        }
+      ]
+    },
+    {
+      "t": 56.8,
+      "launcher_rc": null,
+      "hsj_pids": [
+        846303
+      ],
+      "maps_info": [
+        {
+          "pid": 846303,
+          "comm": "Mb108UiThread",
+          "test_wintab_mapped": true,
+          "test_helper_mapped": true,
+          "builtin_wintab_mapped": false
+        }
+      ],
+      "x98_wins": [
+        {
+          "wid": 33554441,
+          "pid": 846303,
+          "wm_class": "\"steam_app_4071422257\", \"steam_app_4071422257\""
+        }
+      ]
+    }
+  ],
+  "test_app_logs": {
+    "hsjpro_20261223.log": {
+      "line_count": 117,
+      "fatal_non_crashprompt": [],
+      "renderer_lines": [
+        "2026/12/23 20:29:18.072[Info][316]:[HSJ_GL_GEOMETRY v3] driver hwnd= 0x100b0 hglrc= 0x31000 vendor= Mesa renderer= llvmpipe (LLVM 20.1.2, 256 bits) version= 4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.5 pixelF",
+        "2026/12/23 20:29:19.835[Info][504]:[HSJ_GL_GEOMETRY v3] driver hwnd= 0x100e0 hglrc= 0x11001 vendor= Mesa renderer= llvmpipe (LLVM 20.1.2, 256 bits) version= 4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.5 pixelF"
+      ],
+      "tablet_lines": [
+        "2026/12/23 20:29:18.080[Info][TabletInputManager.cpp:52][316]:[TabletInputManager] startup savedApi= 1 preferredApi= 1 activeApi= 1 success= true error= \"\""
+      ],
+      "api_success_lines": [
+        "2026/12/23 20:29:18.080[Info][TabletInputManager.cpp:52][316]:[TabletInputManager] startup savedApi= 1 preferredApi= 1 activeApi= 1 success= true error= \"\""
+      ]
+    }
+  },
+  "xwt_log_tail": "==== XWinTab hardened build session start ====\nLoaded XWinTabHelper.dll.so exports (hardened build)\nprobe_device_now: selected device id -1\nWTOpenW: called (enable=1)\nWTOpenW: opened handle 0000000000000080\nevent thread: started\n",
+  "proton_log_exists": true,
+  "proton_log_loaddll_mscms": [
+    "32963.983:0138:013c:trace:loaddll:build_module Loaded L\"C:\\\\windows\\\\system32\\\\mscms.dll\" at 00006FFFF34E0000: native"
+  ],
+  "proton_log_loaddll_wintab": [
+    "32964.213:0138:013c:trace:loaddll:build_module Loaded L\"C:\\\\windows\\\\system32\\\\wintab32.dll\" at 00006FFFF28D0000: native",
+    "32964.214:0138:013c:trace:loaddll:build_module Loaded L\"C:\\\\windows\\\\system32\\\\XWinTabHelper.dll\" at 00007590AB3E0000: builtin"
+  ],
+  "proton_log_unimplemented_mscms": [],
+  "proton_log_pagefault_or_unhandled": [],
+  "launcher_log_lines_count": 7,
+  "launcher_log_mscms_abort": [],
+  "launcher_log_mesa_override": [],
+  "post_all_hsj_pids": [],
+  "post_x98_lock": false,
+  "prod_shas_unchanged_by_test": true
+}

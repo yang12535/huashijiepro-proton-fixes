@@ -1,0 +1,32 @@
+{
+  "suite_a.py": {
+    "baseline_failed_count": 10,
+    "new_failed_count": 10,
+    "newly_failed_ids": [],
+    "newly_fixed_ids": [],
+    "shared_failed_key_changes": {}
+  },
+  "suite_b.py": {
+    "baseline_failed_count": 3,
+    "new_failed_count": 3,
+    "newly_failed_ids": [],
+    "newly_fixed_ids": [],
+    "shared_failed_key_changes": {}
+  },
+  "suite_c.py": {
+    "baseline_failed_count": 0,
+    "new_failed_count": 1,
+    "newly_failed_ids": [
+      "8-wrappers-runtime"
+    ],
+    "newly_fixed_ids": [],
+    "shared_failed_key_changes": {}
+  },
+  "suite_d_extra.py": {
+    "baseline_failed_count": 0,
+    "new_failed_count": 0,
+    "newly_failed_ids": [],
+    "newly_fixed_ids": [],
+    "shared_failed_key_changes": {}
+  }
+}

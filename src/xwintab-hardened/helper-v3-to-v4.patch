@@ -1,0 +1,23 @@
+--- v3/XWinTabHelper.c
++++ v4/XWinTabHelper.c
+@@ -487,9 +487,19 @@
+         return 0;
+     }
+ 
++    int num_classes = xcb_input_open_device_class_info_length(reply);
++    // OpenDevice returns 2-byte InputClassInfo records in a libxcb reply
++    // allocation of exactly 32 + 4*reply->length bytes, while libxcb's
++    // class_info_length() trusts the raw num_classes byte. Validate count
++    // before reading any record; valid X servers always satisfy
++    // num_classes <= 2*length (j <= 2*ceil(j/2)).
++    if (num_classes < 0 || (size_t)num_classes > 2u * (size_t)reply->length) {
++        free(reply);
++        return 0;
++    }
++
+     xcb_input_input_class_info_t *info =
+         xcb_input_open_device_class_info(reply);
+-    int num_classes = xcb_input_open_device_class_info_length(reply);
+ 
+     // SelectExtensionEvent XEventClass low byte is the absolute XI1 event type
+     // (extension eventBase + offset): verified against xserver Xi/grabdev.c

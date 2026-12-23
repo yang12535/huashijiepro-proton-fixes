@@ -1,0 +1,36 @@
+2026-12-23 画世界 Pro Steam 启动失败 / Proton 更新原始日志摘录（公开仓脱敏版）
+脱敏规则：所有用户名 yangtim 替换为 <user>；console_log.txt 原始 argv 分隔符 NUL（\x00）替换为空格以便阅读。
+行号 L<n> 对应采集时刻（2026-12-23 21:30–21:35 CST）各日志文件中的原始 1-based 行号（日志后续追加不影响既有行号，轮转除外）。
+已用生产 hsjpro.ini 的真实 user token 字节扫描确认：本文件 0 命中。
+
+=== 来源：Steam/应用日志 content_log.txt ===
+[content_log.txt L25453] （Proton Experimental（AppID 1493710）开始调度更新）
+[2026-12-23 20:11:22] AppID 1493710 scheduler update : Priority First, not played for 10224139 seconds, update disabled for 0 seconds
+
+[content_log.txt L25484] （Proton 更新从 downloading 提交到 Proton - Experimental（1669 个文件更新））
+[2026-12-23 20:11:44] AppID 1493710 starting commit from "/home/<user>/.local/share/Steam/steamapps/downloading/1493710" to "/home/<user>/.local/share/Steam/steamapps/common/Proton - Experimental" : 1669 updated, 1 moved, 0 deleted files
+
+[content_log.txt L25486] （Proton 更新完成，BuildID 27566432（即 20261221））
+[2026-12-23 20:11:45] AppID 1493710 finished update, 2 mounted depots (BuildID 27566432) : 1493711 (96115516423999185),4862111 (917133174890760973),
+
+=== 来源：Steam/应用日志 console_log.txt ===
+[console_log.txt L39207] （【历史正常对照】2026-12-11 21:13:29 无分号旧 LO：/bin/sh -c 执行 WINEDLLOVERRIDES=mscms=n WINE_SIMULATE_WRITECOPY=1）
+[2026-12-11 21:13:29] steam-runtime-launch-client\0--alongside-steam\0--forward-fd=122\0--\0/home/<user>/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/steam-runtime-supervisor\0--terminate-when-signaled\0--edit-env-fd=122\0--\0/bin/sh\0-c\0WINEDLLOVERRIDES=mscms=n WINE_SIMULATE_WRITECOPY=1  /home/<user>/.local/share/Steam/steamrt64/steam-launch-wrapper -- /home/<user>/.local/share/Steam/steamrt64/reaper SteamLaunch AppId=4071422257 -- '/home/<user>/.local/share/Steam/steamapps/common/SteamLinuxRuntime_4'/_v2-entry-point --verb=waitforexitandrun -- '/home/<user>/.local/share/Steam/steamapps/common/Proton - Experimental'/proton waitforexitandrun  "/home/<user>/.local/share/Steam/steamapps/compatdata/4071422257/pfx/drive_c/Program Files/HuashijiePro/hsjpro.exe"\0
+
+[console_log.txt L39965] （【故障 LO】2026-12-23 20:12:19 Steam 经 /bin/sh -c 执行未加引号的 WINEDLLOVERRIDES=mscms=n;wintab32=n,b（分号处被 shell 截断））
+[2026-12-23 20:12:19] steam-runtime-launch-client\0--alongside-steam\0--forward-fd=143\0--\0/home/<user>/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/steam-runtime-supervisor\0--terminate-when-signaled\0--edit-env-fd=143\0--\0/bin/sh\0-c\0WINEDLLOVERRIDES=mscms=n;wintab32=n,b WINE_SIMULATE_WRITECOPY=1 mesa_glthread=false  /home/<user>/.local/share/Steam/steamrt64/steam-launch-wrapper -- /home/<user>/.local/share/Steam/steamrt64/reaper SteamLaunch AppId=4071422257 -- '/home/<user>/.local/share/Steam/steamapps/common/SteamLinuxRuntime_4'/_v2-entry-point --verb=waitforexitandrun -- '/home/<user>/.local/share/Steam/steamapps/common/Proton - Experimental'/proton waitforexitandrun  "/home/<user>/.local/share/Steam/steamapps/compatdata/4071422257/pfx/drive_c/Program Files/HuashijiePro/hsjpro.exe"\0
+
+=== 来源：Steam/应用日志 console-linux.txt ===
+[console-linux.txt L50993] （mesa_glthread 环境变量已传入（证明 LO 分号后半段其余变量仍生效，唯独 WINEDLLOVERRIDES 丢了））
+[2026-12-23 20:12:08] ATTENTION: default value of option mesa_glthread overridden by environment.
+
+[console-linux.txt L51002] （第一次失败：20:12:11 Wine 报 mscms.dll.WcsCreateIccProfile 未实现函数 abort（调用地址 00006FFFFFBFD927））
+[2026-12-23 20:12:11] wine: Call from 00006FFFFFBFD927 to unimplemented function mscms.dll.WcsCreateIccProfile, aborting
+
+[console-linux.txt L51087] （第二次失败：20:12:36 同一地址再次 abort）
+[2026-12-23 20:12:36] wine: Call from 00006FFFFFBFD927 to unimplemented function mscms.dll.WcsCreateIccProfile, aborting
+
+=== 来源：Steam/应用日志 hsjpro_20261223.log ===
+[hsjpro_20261223.log L471] （画世界应用日志 Fatal：Cannot create window: no screens available（Qt 无屏幕可用的次生现象））
+2026/12/23 20:12:11.162[Fatal][316]:Cannot create window: no screens available
+

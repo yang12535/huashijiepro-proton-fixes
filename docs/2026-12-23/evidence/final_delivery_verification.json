@@ -1,0 +1,231 @@
+{
+  "timestamp": "2026-12-23 20:49:50 CST",
+  "all_pass": true,
+  "passed": 27,
+  "total": 27,
+  "checks": [
+    {
+      "name": "0 outputs has no __pycache__ after verified cleanup",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "1 hsj_tool.py sha 5689bd40, 1256 lines, 0755, exact 8 equal-line changes vs 399e0953",
+      "pass": true,
+      "detail": {
+        "changed_line_numbers": [
+          345,
+          684,
+          690,
+          757,
+          759,
+          760,
+          761,
+          762
+        ]
+      }
+    },
+    {
+      "name": "2 binary prod wintab32.dll plain 0664 size sha",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2 binary prod XWinTabHelper.dll.so plain 0664 size sha",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2 binary B/patched-binaries wintab32.dll plain 0664 size sha",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2 binary B/patched-binaries XWinTabHelper.dll.so plain 0664 size sha",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2 manifest deployed/orig shas and pointer valid",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2 Proton shared wintab32.dll matches post-20:11 Steam official build 7c35360a (plain 0555)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2 mscms.dll and icuuc.dll unchanged and B mscms backup matches",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2 user.reg diff vs pristine backup is exactly +\"mscms\"=\"native\" and mode 0664",
+      "pass": true,
+      "detail": {
+        "diff_lines": [
+          "+\"mscms\"=\"native\""
+        ]
+      }
+    },
+    {
+      "name": "2 hsjpro.ini api=1 and exactly one user= line (length recorded only)",
+      "pass": true,
+      "detail": {
+        "user_line_count": 1,
+        "user_line_total_len": 1835
+      }
+    },
+    {
+      "name": "2 B permissions 0700 history 0700 ini.orig/settings.orig 0600",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2 patched-source backup-20261223-153226 7 file hashes intact",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2 patched-source 审计附录 7 file hashes intact",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "3 target prefix wineservers / app_running / steam-state consistency",
+      "pass": true,
+      "detail": {
+        "prefix_wineservers": [],
+        "app_running": [],
+        "steam_running_count": 3
+      }
+    },
+    {
+      "name": "3 no Xvfb processes alive",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "3 no test X locks/sockets and no /dev/shm/hsj_lo* leftovers",
+      "pass": true,
+      "detail": {
+        "locks": [],
+        "shm": []
+      }
+    },
+    {
+      "name": "3 /home free space > 2 GiB",
+      "pass": true,
+      "detail": {
+        "avail_GiB": 63.28
+      }
+    },
+    {
+      "name": "4 status py and sh rc=0, stdout byte-identical, 10 protected files unchanged, zero user leak",
+      "pass": true,
+      "detail": {
+        "rc_py": 0,
+        "rc_sh": 0,
+        "diff_files": [],
+        "user_leak": false
+      }
+    },
+    {
+      "name": "4 status shows both mscms and wintab32 override native and expected semicolon warning on current VDF",
+      "pass": true,
+      "detail": {
+        "has_mscms_native": true
+      }
+    },
+    {
+      "name": "4 outputs still has no __pycache__ after running status",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "5 all markdown links resolve inside outputs/ with valid anchors (no work/ links)",
+      "pass": true,
+      "detail": {
+        "checked_file_links": 86,
+        "pure_anchors": [
+          {
+            "file": "画世界Pro-Proton问题优化报告.md",
+            "anchor": "54-误降级后的完整恢复-sop",
+            "found": true
+          }
+        ],
+        "issues": [],
+        "issue_count": 0
+      }
+    },
+    {
+      "name": "5 no shell rm command lines inside fenced code blocks in outputs md files",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "5 main report chapters 1..8 in order and 5.4 SOP heading present",
+      "pass": true,
+      "detail": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "name": "5 zero non-placeholder user=\"...\" values, zero JWT, zero Bearer in reports/appendices",
+      "pass": true,
+      "detail": {
+        "user_eq": [],
+        "jwt": [],
+        "bearer": []
+      }
+    },
+    {
+      "name": "5 real hsjpro.ini user= value appears in ZERO files under outputs/",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "5 every full 64-hex sha cited in REPORT and README exists as a real file on disk",
+      "pass": true,
+      "detail": {
+        "total_unique_shas": 21,
+        "missing_count": 0,
+        "missing": []
+      }
+    }
+  ],
+  "status_stdout_sha256": "63e839371b5417fc3173f67d6279bfd54bd3648a4c8c7305c6148260576bab97",
+  "sha_to_sample_path": {
+    "7efd39132ea75bbae68dcc49246dc8c133b6c1626add761d05d7ebf082163f28": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/画世界-收集诊断信息.sh",
+    "3cbf90e9370ee8a010e6181931a4d2110573f480e28c88b0914a6a02cd63111c": "<HOME>/.local/share/Steam/steamapps/compatdata/4071422257/pfx/drive_c/Program Files/HuashijiePro/icuuc.dll",
+    "5689bd40db10373120f2f843f0a3a46a57b9b4c4b53e24010ab271a67cb47d2b": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/hsj_tool.py",
+    "e8c5382b7bc2c966b6d073f8852d47b92518b20e93e843e71ada77c48e7ad313": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/patched-binaries/XWinTabHelper.dll.so",
+    "c370193bb37ea58a8184341c4ba06e3c9ae6ac4091dcb1846685e558d53c1302": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/画世界-一键回滚.sh",
+    "90b79e5080a07fd86db71df1758e58bfeec7c32695966b7bcce252622d4bb88d": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/画世界-状态与切换.sh",
+    "7da9ac87980e3c0376e732cc11dfe873a23b8af033b831121a1effabdb3bb041": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/patched-source/WinTab.c",
+    "295f0c2a5e2c9ac36d464f502d1c5d095868501adae6464ff4b695a676308175": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/history-v1-rem-bug/XWinTabHelper.dll.so.v1",
+    "b920b5911a9c598fb8918c2a9e41b731b44c589ddd400b0bf32982eebe275591": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/patched-source/helper-v3-to-v4.patch",
+    "1a8f566c8da94cba63dba6e11dd4043010e651b6f5cd7e5995522b5477ba86b4": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/patched-source/BUILDING.md",
+    "359a26ba6a3ef02bc13513b60919c73495c0adf6f1aaea829586367e258736fd": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/XWinTabHelper.dll.so.orig",
+    "b8ccdda7f3966f25e7bb875519b01990b7cf7e72a74088b2e9f3d2ca22a19b44": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/history-v1-rem-bug/XWinTabHelper.dll.so.v3",
+    "3b450f974e03ec16fddf0a46ba90b59d73c3ce30debc92c4ad3b05d53964e974": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/patched-source/rebuild.sh",
+    "c2f1e7cdacd9dfa547766732a8160babe7076cbdc0ed6a183f096cd678f2bb30": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/patched-source/XWinTabHelper.c",
+    "68c9e587468c3e82f072ece3869fe6a50f1f215a3c8c0be1c9181eb8c3c50083": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/compat-patches-backup/mscms.dll",
+    "ac7d42ea479a4041b1209a4d9c8c42085df4d81453f12e9746c26165ba72426a": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/history-v1-rem-bug/XWinTabHelper.dll.so.v2",
+    "e9e101405e72974aeb9e63f268a480ba0fb80c7a9383d6b6f4987a852f2264b4": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/patched-binaries/wintab32.dll",
+    "7c35360aaf3ed10868924e947d51bc18040099e2e38419698620fe8653b3e033": "<HOME>/.local/share/Steam/steamapps/common/Proton - Experimental/files/lib/wine/x86_64-windows/wintab32.dll",
+    "3b8b730b440e1a2e85e66c8fd59301ca091a9799498187d85c1613bffad7d1e5": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/patched-source/fix-v1-to-v2.patch",
+    "80d415cbde608f528a5b5976074d49d40272e047c8282278ebeb0c1715d560ca": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/wintab32.dll.orig",
+    "b00ec1cebcb65ec232ff65b8f452370cae2ed530b4ffabbc8892263e273febc1": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/outputs/backup-20261223-153226/history-v1-rem-bug/wintab32.dll.v1"
+  },
+  "pycache_removed": [],
+  "df_avail_GiB": 63.28
+}

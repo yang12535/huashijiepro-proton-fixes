@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-12-23 20:28:02",
+  "backup_path": "<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/work/main/lo_mscms_fix/user.reg.before-mscms-override-20261223-202724.bak",
+  "pristine_before_sha256": "a39540b723278c2b525553fe1cfbda7cc6553eb4eff251ee55f24b251fb6c057",
+  "host_reg_add_intermediate_sha256_discarded_from_output": "77ef0032cab6f12ca2683f32b8f1a0305540065c7f6a761e26312226728b0ce1",
+  "final_after_sha256": "8c4af7be09732fe6c1b0fd7070cf2b4a3550828dc26799f007ce5b834d2fbe57",
+  "mode_octal": "0o664",
+  "target_section_literal": "[Software\\\\Wine\\\\AppDefaults\\\\hsjpro.exe\\\\DllOverrides]",
+  "unified_diff": [
+    "--- ",
+    "+++ ",
+    "@@ -779,0 +780 @@",
+    "+\"mscms\"=\"native\""
+  ],
+  "only_one_line_added": true
+}

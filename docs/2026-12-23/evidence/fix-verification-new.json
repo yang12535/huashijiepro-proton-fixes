@@ -1,0 +1,77 @@
+[
+  {
+    "name": "good: field merge keeps FOO/winemenubuilder/mesa=true, removes wintab32, restores overlay, non-target byte-identical",
+    "pass": true,
+    "detail": "WINEDLLOVERRIDES=\"mscms=n;winemenubuilder=n\" FOO=bar WINE_SIMULATE_WRITECOPY=1 mesa_glthread=true %command%"
+  },
+  {
+    "name": "good: rollback/set-* never put env assignments behind wrapper and never mangle quoted values",
+    "pass": true,
+    "detail": "WINEDLLOVERRIDES=mscms=n gamemoderun FOO=bar %command% | XWINTAB_LOG=1 gamemoderun %command% | FOO=\"hello  world\" %command%"
+  },
+  {
+    "name": "safe: missing %command% refuses with rc!=0, no traceback, zero file changes",
+    "pass": true,
+    "detail": "[拒绝执行] 当前 LaunchOptions 缺少 %command%，合并结果将无法定位启动命令；未修改任何文件。请先恢复 %command%，或确认后用 --force 回滚到备份原值。"
+  },
+  {
+    "name": "atomic preflight: missing ini -> rc!=0, clean message, zero changes",
+    "pass": true,
+    "detail": "[错误] 找不到 <HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/work/agent-tool-audit/sandboxes/vfp-zw12us1i/sb/pfx/drive_c/users/steamuser/AppData/Local/HuashijiePro/config/hsjpro.ini，回滚在修改任何文件前终止。"
+  },
+  {
+    "name": "atomic preflight: corrupt helper .orig -> rc!=0, clean message, zero changes",
+    "pass": true,
+    "detail": "[中止] 备份文件哈希与清单不符：<HOME>/Documents/Codex/2026-12-23/x20-steam-proton-huashijie-pro-gg/work/agent-tool-audit/sandboxes/vfp-9e74nyml/sb/backups_root/backup-20261223-153226/XWinTabHelper.dll.so.orig，未修改任何文件。"
+  },
+  {
+    "name": "atomic preflight: null original_LaunchOptions -> rc!=0, clean message, zero changes",
+    "pass": true,
+    "detail": "[中止] manifest 缺少有效的 original_LaunchOptions（或缺键/为 null），回滚在修改任何文件前终止。"
+  },
+  {
+    "name": "atomic preflight: missing LaunchOptions field -> rc!=0, clean message, zero changes",
+    "pass": true,
+    "detail": "[中止] 目标快捷方式缺少 LaunchOptions 字段；未修改任何文件。"
+  },
+  {
+    "name": "partial status honesty: missing live DLL or third-party skip -> rc!=0, clear partial summary, no TypeError",
+    "pass": true,
+    "detail": "[部分回滚] 1 个项目因第三方修改/外部改动未自动恢复，返回码非 0；详见上方原因。\n[部分回滚] 1 个项目因第三方修改/外部改动未自动恢复，返回码非 0；详见上方原因。\n"
+  },
+  {
+    "name": "symlink + reapply: no link write-through; missing deployed_sha256 aborts pre-write with rc!=0",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "INI: api=0 manifest coerced to 1, BOM header handled, user line sha unchanged, backups 0600/0700, lone CR preserved",
+    "pass": true,
+    "detail": "ok1=True ok2=True ok3=True"
+  },
+  {
+    "name": "VDF missing field set-* adds cleanly; nonexistent --manifest & reapply --bogus rejected cleanly with zero writes",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "sentinels: preexisting_sentinels respected on fallback; out-of-bounds path aborts pre-write",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "manifest: relocated directory uses neighbor files; pointer with both keys followed",
+    "pass": true,
+    "detail": "reapply 不改动它们）: mscms.dll=异常(非普通文件或缺失, Proton升级/重建可能已洗回原链接); icuuc.dll=异常(应用目录缺失或非普通文件); WINE_SIMULATE_WRITECOPY='1'（期望 '1'）\nuser.reg 中 hsjpro.exe 的 wintab32 DLL override: 未找到 user.reg（prefix 尚未生成？）\nProton runner version: SANDBOX-PROTON-1.0\n进程状态: steam_pids=[], hsjpro_pids=[], prefix_wineservers=[]\n"
+  },
+  {
+    "name": "diag: quoted user, raw Authorization, JWT, short password, LaunchOptions secrets all absent; DLL sha256 kept; drafts absent",
+    "pass": true,
+    "detail": "ok_leak=True, wsha_in=True"
+  },
+  {
+    "name": "diag: same-second runs produce two distinct archives without overwrite",
+    "pass": true,
+    "detail": ""
+  }
+]

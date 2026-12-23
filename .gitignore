@@ -9,3 +9,10 @@ local-state/
 *.png
 *.dmp
 original-*.dll
+*.reg
+*.orig
+drafts/
+hsjpro.ini*
+settings.ini*
+mscms.dll
+*.token

@@ -1,0 +1,130 @@
+{
+  "collected_at_local": "2026-12-23 21:46:50 CST",
+  "acceptance_type": "real Steam UI click on author machine (DISPLAY :0 / GNOME Wayland), user-initiated",
+  "steam_launch_record_gameprocess_log": {
+    "line_number_1based": 13579,
+    "text": "[2026-12-23 21:08:32] AppID 17486625442055061504 adding PID 904922 as a tracked process \"WINEDLLOVERRIDES=mscms=n;wintab32=n,b WINE_SIMULATE_WRITECOPY=1 mesa_glthread=false  <user>/.local/share/Steam/steamrt64/steam-launch-wrapper -- <user>/.local/share/Steam/steamrt64/reaper SteamLaunch AppId=4071422257 -- '<user>/.local/share/Steam/steamapps/common/SteamLinuxRuntime_4'/_v2-entry-point --verb=waitforexitandrun -- '<user>/.local/share/Steam/steamapps/common/Proton - Experimental'/proton waitforexitandrun  \"<user>/.local/share/Steam/steamapps/compatdata/4071422257/pfx/drive_c/Program Files/HuashijiePro/hsjpro.exe\"\""
+  },
+  "shortcuts_vdf_lo_at_launch": "WINEDLLOVERRIDES=mscms=n;wintab32=n,b WINE_SIMULATE_WRITECOPY=1 mesa_glthread=false %command% (unquoted semicolon, unchanged in VDF)",
+  "main_process": {
+    "pid_at_collection": 905200,
+    "comm": "Mb108UiThread",
+    "started_at_local_approx": "2026-12-23 21:08:36",
+    "elapsed_seconds_at_collection": 2293.6,
+    "alive_at_collection": true
+  },
+  "live_process_env_whitelist_only": {
+    "STEAM_COMPAT_DATA_PATH": "<HOME>/.local/share/Steam/steamapps/compatdata/4071422257",
+    "SteamAppId": "4071422257",
+    "WINE_SIMULATE_WRITECOPY": "1",
+    "mesa_glthread": "false",
+    "wintab32": "n,b",
+    "WINEDLLOVERRIDES": "steam.exe=b;dotnetfx35.exe=b;dotnetfx35setup.exe=b;beclient.dll=b,n;beclient_x64.dll=b,n;winebth.sys=d;opencl=n,d;d3d11=n;d3d10core=n;d3d9=n;dxgi=n;d3d12=n;d3d12core=n"
+  },
+  "shell_truncation_proven_in_live_process": true,
+  "mapped_dll_files_in_live_process": {
+    "wintab32.dll": {
+      "path": "<HOME>/.local/share/Steam/steamapps/compatdata/4071422257/pfx/drive_c/windows/system32/wintab32.dll",
+      "size": 249142,
+      "sha256": "e9e101405e72974aeb9e63f268a480ba0fb80c7a9383d6b6f4987a852f2264b4",
+      "executable_mapping_present": true
+    },
+    "mscms.dll": {
+      "path": "<HOME>/.local/share/Steam/steamapps/compatdata/4071422257/pfx/drive_c/windows/system32/mscms.dll",
+      "size": 649121,
+      "sha256": "68c9e587468c3e82f072ece3869fe6a50f1f215a3c8c0be1c9181eb8c3c50083",
+      "executable_mapping_present": true
+    },
+    "XWinTabHelper.dll.so": {
+      "path": "<HOME>/.local/share/Steam/steamapps/compatdata/4071422257/pfx/drive_c/windows/system32/XWinTabHelper.dll.so",
+      "size": 101688,
+      "sha256": "e8c5382b7bc2c966b6d073f8852d47b92518b20e93e843e71ada77c48e7ad313",
+      "executable_mapping_present": true
+    }
+  },
+  "expected_sha256_match": {
+    "mscms_dll_is_68c9e587_patched": true,
+    "wintab32_dll_is_e9e10140_pe_v2": true,
+    "helper_is_e8c5382b_v4": true
+  },
+  "app_log_session_from_2108": {
+    "log_file": "<HOME>/.local/share/Steam/steamapps/compatdata/4071422257/pfx/drive_c/users/steamuser/AppData/Local/HuashijiePro/log/hsjpro_20261223.log",
+    "session_start_line_1based": 498,
+    "total_lines_in_session_at_collection": 1976,
+    "fatal_count_in_session": 0,
+    "first_window_geometry": {
+      "line_number_1based": 543,
+      "text": "2026/12/23 21:08:38.473[Info][316]:[HSJ_GL_GEOMETRY v3] geometry-before tick= 35324680 tid= 316 hwnd= 0x100e0 window= FluWindow_QMLTYPE_351_QML_357(0x16f71d0) nativeValid= true frame= QRect(349,218 1350x938) clientScreen= QRect(349,218 1350x938) dpi= 96 iconic= false zoomed= false visible= false style= 860b0000 exStyle= 80000 qtNative= QRect(349,218 1350x885) qtLogical= QRect(279,174 1080x708) qtS"
+    },
+    "second_window_1140x825_opened_at_210847": {
+      "line_number_1based": 600,
+      "text": "2026/12/23 21:08:47.283[Info][316]:[HSJ_GL_GEOMETRY v3] native- before tick= 35333490 tid= 316 hwnd= 0x400f8 message= 83 wParam= 1 nativeValid= true frame= QRect(454,208 1140x825) clientScreen= QRect(454,208 1140x825) dpi= 96 iconic= false zoomed= false visible= false style= 86000000 exStyle= 80000 qtNative= QRect(454,208 1140x825) qtState= QFlags<Qt::WindowState>(WindowNoState) ncRect= QRect(454,"
+    },
+    "opengl_driver_line": {
+      "line_number_1based": 525,
+      "text": "2026/12/23 21:08:37.582[Info][316]:[HSJ_GL_GEOMETRY v3] driver hwnd= 0x100b0 hglrc= 0x31000 vendor= AMD renderer= AMD Radeon 780M Graphics (radeonsi, phoenix, LLVM 20.1.2, DRM 3.64, 7.0.0-44-generic) version= 4.6 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.5 pixelFormat= 25 format= QSurfaceFormat(version 4.6, options QFlags<QSurfaceFormat::FormatOption>(DeprecatedFunctions), depthBufferSize"
+    },
+    "tablet_startup_line": {
+      "line_number_1based": 527,
+      "text": "2026/12/23 21:08:37.588[Info][TabletInputManager.cpp:52][316]:[TabletInputManager] startup savedApi= 1 preferredApi= 1 activeApi= 1 success= true error= \"\""
+    },
+    "crash_prompt_line": {
+      "line_number_1based": 554,
+      "text": "2026/12/23 21:08:38.501[Info][SettingsHelper.cpp:366][316]:[CrashPrompt] Fatal crashes in the last hour: 0"
+    },
+    "stylus_and_gl_counters": {
+      "hsj_paint_view_stylus_press_count": 16,
+      "first_stylus_press": {
+        "line_number_1based": 1072,
+        "text": "2026/12/23 21:09:31.597[Debug][HsjPaintView.cpp:1108][316]:[HsjPaintView] stylus press toolId= \"TOOL_ID_Brush\" toolType= 2 button= QFlags<Qt::MouseButton>(LeftButton)"
+      },
+      "last_stylus_press": {
+        "line_number_1based": 1948,
+        "text": "2026/12/23 21:18:03.431[Debug][HsjPaintView.cpp:1108][316]:[HsjPaintView] stylus press toolId= \"TOOL_ID_Brush\" toolType= 2 button= QFlags<Qt::MouseButton>(LeftButton)"
+      },
+      "no_pressure_data_count": 0,
+      "pickcolor_begin_count": 0,
+      "gl_error_count": 0,
+      "hang_detected_count": 0,
+      "swap_failed_count": 0,
+      "boundary_note": "16 次画布 stylus press（toolType=2, TOOL_ID_Brush）与 0 次 no pressure data / pickcolor-begin 证明真实画笔事件进入画布且无鼠标模式退化；日志行本身不打印压力浮点数值，主观压感曲线手感仍以用户本人确认为准。"
+    }
+  },
+  "all_pass": true,
+  "session_end_and_user_reg_persistence": {
+    "session_end_verified_at_local": "2026-12-23 22:00 CST",
+    "exit_nature": "clean user-initiated close (NOT a crash)",
+    "evidence_lines": {
+      "log_line_2510": "2026/12/23 21:59:34.869[Debug][main.qml:130][316]:【Application】程序结束！",
+      "log_line_2511": "2026/12/23 21:59:34.870[Info][HsjEngine.cpp:533][316]:HsjEngine::exitEngine true",
+      "gameprocess_log_root_exit": "[2026-12-23 21:59:35] AppID 17486625442055061504 no longer tracking PID 904922, exit code 0"
+    },
+    "session_wall_clock_start_local": "2026-12-23 21:08:32",
+    "session_wall_clock_end_local": "2026-12-23 21:59:34.870",
+    "session_total_duration_seconds_approx": 3062.9,
+    "session_total_duration_minutes_approx": 51.0,
+    "final_session_counts": {
+      "stylus_press": 16,
+      "first_stylus_press_line": 1072,
+      "last_stylus_press_line": 1948,
+      "no_pressure_data": 0,
+      "pickcolor_begin": 0,
+      "fatal": 0,
+      "gl_error": 0,
+      "hang_detected": 0,
+      "swap_failed": 0,
+      "make_current_success_true": 170,
+      "swap_before_success_true": 166
+    },
+    "user_reg_after_wineserver_exit": {
+      "dll_overrides_section_lines": [
+        "[Software\\\\Wine\\\\AppDefaults\\\\hsjpro.exe\\\\DllOverrides]",
+        "\"mscms\"=\"native\"",
+        "\"wintab32\"=\"native\""
+      ],
+      "only_diff_vs_pre_insert_backup_is_added_mscms_line_plus_wine_fonts_time_stamp": true,
+      "mscms_native_override_persisted_after_clean_wineserver_shutdown": true,
+      "wintab32_native_override_persisted_after_clean_wineserver_shutdown": true
+    }
+  }
+}

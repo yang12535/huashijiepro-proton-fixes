@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-23 20:42:17",
+  "baseline_vdf_sha256": "9e90d0692419f45088a0a1219cff5a49e9684386feb02862dd4e2ee72a486570",
+  "current_vdf_sha256": "46ba915fb403b26140ae4ed251e0bac369a5a2aa0cf139373756112c17b8d62f",
+  "current_vdf_mtime": "2026-12-23 20:12:19",
+  "shortcut_keys_equal": true,
+  "changed_shortcut_keys": [
+    "1"
+  ],
+  "target_key": "1",
+  "changed_fields_on_target": {
+    "AllowOverlay": [
+      "(2, 1)",
+      "(2, 0)"
+    ],
+    "LastPlayTime": [
+      "(2, 1796994868)",
+      "(2, 1798027939)"
+    ],
+    "LaunchOptions": [
+      "(1, 'WINEDLLOVERRIDES=mscms=n WINE_SIMULATE_WRITECOPY=1 %command%')",
+      "(1, 'WINEDLLOVERRIDES=mscms=n;wintab32=n,b WINE_SIMULATE_WRITECOPY=1 mesa_glthread=false %command%')"
+    ]
+  },
+  "non_target_shortcuts_unchanged": true
+}

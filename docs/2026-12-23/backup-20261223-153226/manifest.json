@@ -1,0 +1,38 @@
+{
+  "manifest_dir": "<local-backup-dir>",
+  "original_LaunchOptions": "WINEDLLOVERRIDES=mscms=n WINE_SIMULATE_WRITECOPY=1 %command%",
+  "original_AllowOverlay": 1,
+  "deployed_LaunchOptions": "WINEDLLOVERRIDES=mscms=n;wintab32=n,b WINE_SIMULATE_WRITECOPY=1 mesa_glthread=false %command%",
+  "deployed_AllowOverlay": 0,
+  "managed_env_keys": [
+    "mesa_glthread"
+  ],
+  "created_sentinels": [],
+  "preexisting_sentinels": [],
+  "original_hsjpro_api": "1",
+  "backups": {
+    "wintab32": {
+      "file": "wintab32.dll.orig",
+      "sha256": "80d415cbde608f528a5b5976074d49d40272e047c8282278ebeb0c1715d560ca",
+      "deployed_sha256": "e9e101405e72974aeb9e63f268a480ba0fb80c7a9383d6b6f4987a852f2264b4",
+      "previous_deployed_sha256_history": [
+        "b00ec1cebcb65ec232ff65b8f452370cae2ed530b4ffabbc8892263e273febc1"
+      ]
+    },
+    "helper": {
+      "file": "XWinTabHelper.dll.so.orig",
+      "sha256": "359a26ba6a3ef02bc13513b60919c73495c0adf6f1aaea829586367e258736fd",
+      "deployed_sha256": "e8c5382b7bc2c966b6d073f8852d47b92518b20e93e843e71ada77c48e7ad313",
+      "previous_deployed_sha256_history": [
+        "295f0c2a5e2c9ac36d464f502d1c5d095868501adae6464ff4b695a676308175",
+        "ac7d42ea479a4041b1209a4d9c8c42085df4d81453f12e9746c26165ba72426a",
+        "b8ccdda7f3966f25e7bb875519b01990b7cf7e72a74088b2e9f3d2ca22a19b44"
+      ]
+    }
+  },
+  "preserved_compat_patches": {
+    "mscms.dll_sha256": "68c9e587468c3e82f072ece3869fe6a50f1f215a3c8c0be1c9181eb8c3c50083",
+    "icuuc.dll_sha256": "3cbf90e9370ee8a010e6181931a4d2110573f480e28c88b0914a6a02cd63111c",
+    "WINE_SIMULATE_WRITECOPY": "1"
+  }
+}

@@ -1,0 +1,138 @@
+--- work/main/helper-rem-fix/src-patched/WinTab.c	2026-12-23 15:09:20.972785835 +0800
++++ work/main/wintab-v2-build/WinTab.c	2026-12-23 18:41:50.727631008 +0800
+@@ -54,6 +54,7 @@
+ typedef struct QueueItemTAG {
+     PacketData pkt;
+     UINT kind;
++    BOOL syncCursor;
+ } QueueItem;
+ 
+ typedef struct PacketQueueTAG {
+@@ -70,7 +71,7 @@
+     HCTX handle;
+     BOOL enabled;
+     BOOL inProximity;
+-    BOOL syncCursorOnNextNormal;
++    BOOL cursorSyncPending;
+     int requestedQueueSize;
+     LONG refExtX;
+     LONG refExtY;
+@@ -442,11 +443,6 @@
+     DWORD now = GetTickCount();
+     if (now == 0)
+         now = 1;
+-    // Wrap-safe monotonicity: never repeat or go backward in the same ms burst.
+-    if ((LONG)(now - g_context.lastPkTime) <= 0)
+-        now = g_context.lastPkTime + 1;
+-    if (now == 0)
+-        now = 1;
+     g_context.lastPkTime = now;
+     return now;
+ }
+@@ -469,6 +465,7 @@
+     QueueItem item;
+     item.kind = QK_NORMAL;
+     item.pkt = *pkt;
++    item.syncCursor = g_context.cursorSyncPending ? TRUE : FALSE;
+ 
+     QueueItem *dst = queue_push_grow(&g_context.queue, &item);
+     if (!dst)
+@@ -480,6 +477,8 @@
+         queue_rollback_tail(&g_context.queue);
+         return FALSE;
+     }
++    if (item.syncCursor)
++        g_context.cursorSyncPending = FALSE;
+     return TRUE;
+ }
+ 
+@@ -490,6 +489,7 @@
+     QueueItem item;
+     item.kind = is_in ? QK_PROX_IN : QK_PROX_OUT;
+     item.pkt = *pkt;
++    item.syncCursor = FALSE;
+ 
+     QueueItem *dst = queue_push_grow(&g_context.queue, &item);
+     if (!dst) {
+@@ -517,12 +517,13 @@
+     if (!g_context.inProximity)
+         return;
+ 
++    g_context.cursorSyncPending = FALSE;
++
+     PacketData relPkt;
+     fill_base_packet_locked(&relPkt, TPS_PROXIMITY, 0, 0, serialNum);
+     push_normal_locked(&relPkt);
+ 
+     g_context.inProximity = FALSE;
+-    g_context.syncCursorOnNextNormal = FALSE;
+ 
+     PacketData outPkt;
+     fill_base_packet_locked(&outPkt, 0, 0, 0, serialNum);
+@@ -625,7 +626,7 @@
+         g_context.lastPkY = py;
+ 
+         g_context.inProximity = TRUE;
+-        g_context.syncCursorOnNextNormal = TRUE;
++        g_context.cursorSyncPending = TRUE;
+ 
+         DWORD sn = serial++;
+         if (!serial)
+@@ -655,7 +656,7 @@
+         g_context.lastPkX = px;
+         g_context.lastPkY = py;
+         g_context.inProximity = TRUE;
+-        g_context.syncCursorOnNextNormal = TRUE;
++        g_context.cursorSyncPending = TRUE;
+ 
+         DWORD sn = serial++;
+         if (!serial)
+@@ -977,7 +978,7 @@
+     g_context.hwnd = hwnd;
+     g_context.enabled = enable;
+     g_context.inProximity = FALSE;
+-    g_context.syncCursorOnNextNormal = FALSE;
++    g_context.cursorSyncPending = FALSE;
+     g_context.requestedQueueSize = 128;
+     g_context.refExtX = g_context.logContext.lcInExtX;
+     g_context.refExtY = g_context.logContext.lcInExtY;
+@@ -1359,8 +1360,7 @@
+         // Head is QK_NORMAL: pop consecutive normal packets up to count, stopping
+         // strictly at any proximity head (never crossing a prox item).
+         QueueItem *it = queue_read(&g_context.queue);
+-        if (read == 0 && g_context.syncCursorOnNextNormal) {
+-            g_context.syncCursorOnNextNormal = FALSE;
++        if (!syncCursor && it->syncCursor) {
+             syncCursor = TRUE;
+             syncPkX = it->pkt.pkX;
+             syncPkY = it->pkt.pkY;
+@@ -1396,12 +1396,25 @@
+         return 0;
+     }
+ 
+-    int limit = g_context.queue.count < count ? g_context.queue.count : count;
+     char *out = (char *)ptr;
+     int read = 0;
+-    for (int i = 0; i < limit; i++) {
+-        int pos = (g_context.queue.nextRead + i) % g_context.queue.size;
+-        UINT written = packet_copy(&g_context, &g_context.queue.buffer[pos].pkt, out);
++    while (read < count) {
++        if (g_context.queue.count <= read)
++            break;
++        int pos = (g_context.queue.nextRead + read) % g_context.queue.size;
++        QueueItem *it = &g_context.queue.buffer[pos];
++
++        if (it->kind != QK_NORMAL) {
++            if (count == 1 && read == 0) {
++                UINT written = packet_copy(&g_context, &it->pkt, out);
++                if (out)
++                    out += written;
++                read = 1;
++            }
++            break;
++        }
++
++        UINT written = packet_copy(&g_context, &it->pkt, out);
+         if (out)
+             out += written;
+         read++;

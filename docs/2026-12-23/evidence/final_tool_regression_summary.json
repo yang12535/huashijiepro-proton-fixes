@@ -1,0 +1,59 @@
+{
+  "tool_sha256": "5689bd40db10373120f2f843f0a3a46a57b9b4c4b53e24010ab271a67cb47d2b",
+  "total_lines": 1256,
+  "changed_lines_vs_399e0953": [
+    345,
+    684,
+    690,
+    757,
+    759,
+    760,
+    761,
+    762
+  ],
+  "mode_octal": "0o755",
+  "verify_fix_15": {
+    "rc": 0,
+    "passed": 15,
+    "total": 15,
+    "failed_names": []
+  },
+  "sh_c_child_env_checks": [
+    {
+      "label": "exact current LO quoted",
+      "pass": true,
+      "child_env": {
+        "WINEDLLOVERRIDES": "mscms=n;wintab32=n,b",
+        "wintab32": null,
+        "mesa_glthread": "false",
+        "WINE_SIMULATE_WRITECOPY": "1"
+      }
+    },
+    {
+      "label": "single dll unquoted preserved",
+      "pass": true,
+      "child_env": {
+        "WINEDLLOVERRIDES": "mscms=n",
+        "wintab32": null,
+        "mesa_glthread": "false",
+        "WINE_SIMULATE_WRITECOPY": "1"
+      }
+    },
+    {
+      "label": "triple dll override",
+      "pass": true,
+      "child_env": {
+        "WINEDLLOVERRIDES": "mscms=n;wintab32=n,b;winemenubuilder=d",
+        "wintab32": null,
+        "mesa_glthread": "false",
+        "WINE_SIMULATE_WRITECOPY": "1"
+      }
+    }
+  ],
+  "deploy_lo_format": "WINEDLLOVERRIDES=\"mscms=n;wintab32=n,b\" WINE_SIMULATE_WRITECOPY=1 mesa_glthread=false %command%",
+  "deploy_lo_pass": true,
+  "rollback_lo_format": "WINEDLLOVERRIDES=mscms=n WINE_SIMULATE_WRITECOPY=1 mesa_glthread=false %command%",
+  "rollback_lo_pass": true,
+  "status_diff_note": "suite_c 8-wrappers-runtime only differs because TOOL run directly from outputs/ has sibling backup-* manifest (expected per test note line 397); all other suites A/B/D failures identical to pre-patch 399e0953 baseline (see suite_differential_vs_399e0953.json).",
+  "ALL_PASS": true
+}

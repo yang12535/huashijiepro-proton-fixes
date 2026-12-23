@@ -1,5 +1,7 @@
 # 在同版本环境中恢复
 
+> **2026-12-23 更新提示**：本篇为 2026-10-21 基线归档原文，哈希与命令对应 `experimental-11.0-20261014-x86_64` 与 XWinTab v0.5.0 原版方案。最新推荐配置（加固 PE v2 / helper v4、`user.reg` `mscms=native` 与 `wintab32=native` 兜底、启动项 `WINEDLLOVERRIDES` 含分号时必须写成 `WINEDLLOVERRIDES="mscms=n;wintab32=n,b"`、支持 `20261221` 的 `mscms` 本地补丁脚本）请以 [2026-12-23 优化报告](2026-12-23/画世界Pro-Proton问题优化报告.md)、[tools/README.md](../tools/README.md) 与 [scripts/README-mscms.md](../scripts/README-mscms.md) 为准。任何写入操作前先保存画稿、退出画世界；涉及 Steam 启动项/VDF 修改必须先完全退出 Steam。
+
 这些步骤保留已经验证的配置。不要对运行中的画世界执行文件替换；先保存画稿并正常退出。无需安装或切换系统数位板驱动。
 
 ## 路径

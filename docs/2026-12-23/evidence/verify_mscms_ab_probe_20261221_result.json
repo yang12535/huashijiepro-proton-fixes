@@ -1,0 +1,54 @@
+{
+  "A_unpatched_builtin_load": {
+    "rc": 1,
+    "loaddll_mscms": [
+      "00d8:trace:loaddll:build_module Loaded L\"C:\\\\windows\\\\system32\\\\mscms.dll\" at 00006FFFFE220000: builtin"
+    ],
+    "probe_lines": [
+      "MODULE_PATH=C:\\windows\\system32\\mscms.dll",
+      "PROC_OFFSET=0x12e8",
+      "BYTES=4883ec28488d"
+    ],
+    "unimplemented_mscms": [
+      "wine: Call from 00006FFFFFBFD927 to unimplemented function mscms.dll.WcsCreateIccProfile, aborting",
+      "Unhandled exception: unimplemented function mscms.dll.WcsCreateIccProfile called in 64-bit code (0x006fffffbfd927).",
+      "wine: Call from 00006FFFFFBFD927 to unimplemented function mscms.dll.WcsCreateIccProfile, aborting"
+    ],
+    "page_fault": [],
+    "subprocess_rc": 0,
+    "stderr_tail": ""
+  },
+  "B_patched_native_load": {
+    "rc": 0,
+    "loaddll_mscms": [
+      "00dc:trace:loaddll:build_module Loaded L\"C:\\\\windows\\\\system32\\\\mscms.dll\" at 00006FFFFE1F0000: native"
+    ],
+    "probe_lines": [
+      "MODULE_PATH=C:\\windows\\system32\\mscms.dll",
+      "PROC_OFFSET=0x12e8",
+      "BYTES=31c0c328488d",
+      "CALL_RETURNED=0"
+    ],
+    "unimplemented_mscms": [],
+    "page_fault": [],
+    "subprocess_rc": 0,
+    "stderr_tail": ""
+  },
+  "patch_meta": {
+    "rva": "0x12e8",
+    "offset": 4840,
+    "proton_version": "experimental-11.0-20261221-x86_64",
+    "original_sha256": "513d013bc733f069b1a841352997726ceba882554c5403e0349584a5ba34ebbf",
+    "patched_sha256": "9495968abc33a864a86fce9538bf83cd657d9b1eaab7d6f8504063188a39648c"
+  },
+  "proton_version": "experimental-11.0-20261221-x86_64",
+  "shared_proton_mscms_sha_before": "513d013bc733f069b1a841352997726ceba882554c5403e0349584a5ba34ebbf",
+  "shared_proton_mscms_sha_after": "513d013bc733f069b1a841352997726ceba882554c5403e0349584a5ba34ebbf",
+  "shared_proton_mscms_unchanged": true,
+  "cleanup": {
+    "base_exists": false,
+    "x_lock_exists": false,
+    "x_socket_exists": false
+  },
+  "all_pass": true
+}
